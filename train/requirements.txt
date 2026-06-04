@@ -1,0 +1,6 @@
+xgboost==2.0.3
+scikit-learn
+onnxmltools
+numpy
+pandas
+pyarrow
