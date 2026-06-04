@@ -43,3 +43,4 @@ The CLT Solver provides advanced material recommendations using a local determin
 - **Scenario-Aware Scoring**: The engine evaluates materials from a curated database (`MATERIAL_DB`) based on the active Ashby scenario. For example, thermal scenarios heavily weight thermal conductivity and cost, while electromagnet scenarios prioritize electrical conductivity.
 - **Contextual Matching**: Materials are scored against the user's computed ABD matrices, M1/M2/M3 indices, and effective properties (like E_eff and ρ_eff).
 - **Benchmark Comparison**: Materials are ranked based on their performance relative to the current laminate configuration, with heavy penalties applied to materials that fall below the user's current benchmark MSI.
+# Project
