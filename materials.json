@@ -341,7 +341,7 @@
       "beam_min_weight_strength",
       "spring_min_weight_energy"
     ],
-    "application": "Bismaleimide matrix for hot structures: engine nacelles and military aircraft up to 200°C."
+    "application": "Bismaleimide matrix for hot structures: engine nacelles and military aircraft up to 200\u00b0C."
   },
   {
     "name": "Carbon/Phenolic (UD)",
@@ -856,7 +856,7 @@
     "kappa": 0.0,
     "Cp": 880,
     "tags": [],
-    "application": "Oxide ceramic matrix composite for sustained service above 1000°C in turbine liners."
+    "application": "Oxide ceramic matrix composite for sustained service above 1000\u00b0C in turbine liners."
   },
   {
     "name": "Alumina/Epoxy (UD)",
@@ -1346,7 +1346,7 @@
     "application": "Cost-balanced carbon-glass hybrid for wind energy blades and marine masts."
   },
   {
-    "name": "Carbon/Epoxy Filament Wound (Hoop ±89°)",
+    "name": "Carbon/Epoxy Filament Wound (Hoop \u00b189\u00b0)",
     "E1": 32,
     "E2": 125,
     "G12": 5.0,
@@ -1362,7 +1362,7 @@
     "application": "Filament-wound pressure vessel hoop plies; gas cylinders and rocket motor cases."
   },
   {
-    "name": "Carbon NCF Biaxial ±45/Epoxy",
+    "name": "Carbon NCF Biaxial \u00b145/Epoxy",
     "E1": 50,
     "E2": 50,
     "G12": 35,
@@ -1412,7 +1412,7 @@
     "application": "Through-thickness reinforced 3D woven CFRP for delamination-resistant joints and thick sections."
   },
   {
-    "name": "Carbon/Epoxy Braided (0/±45)",
+    "name": "Carbon/Epoxy Braided (0/\u00b145)",
     "E1": 85,
     "E2": 20,
     "G12": 18,
@@ -2830,7 +2830,7 @@
     "application": "Through-thickness integrity."
   },
   {
-    "name": "NCF Multiaxial ±45/0/90 CFRP",
+    "name": "NCF Multiaxial \u00b145/0/90 CFRP",
     "E1": 55,
     "E2": 55,
     "G12": 30,
@@ -2862,7 +2862,7 @@
     "application": "Delamination resistant."
   },
   {
-    "name": "CFRP Triaxial Braid 0/±60",
+    "name": "CFRP Triaxial Braid 0/\u00b160",
     "E1": 70,
     "E2": 30,
     "G12": 25,
@@ -2942,7 +2942,7 @@
     "application": "Drape-formable."
   },
   {
-    "name": "Spread-Tow Biaxial ±45 CFRP",
+    "name": "Spread-Tow Biaxial \u00b145 CFRP",
     "E1": 20,
     "E2": 20,
     "G12": 45,
@@ -3317,7 +3317,7 @@
     "application": "Non-crimp fabric biaxial CFRP for wind blade shells and marine racing hulls."
   },
   {
-    "name": "Triaxial NCF Carbon/Epoxy [0/±45]",
+    "name": "Triaxial NCF Carbon/Epoxy [0/\u00b145]",
     "E1": 55,
     "E2": 40,
     "G12": 18,
@@ -4086,7 +4086,7 @@
     "tags": [
       "thermal_min_cost"
     ],
-    "application": "Alumina-silica ceramic blanket for kiln and furnace insulation up to 1400°C."
+    "application": "Alumina-silica ceramic blanket for kiln and furnace insulation up to 1400\u00b0C."
   },
   {
     "name": "Expanded Perlite/Binder Composite",
@@ -4257,7 +4257,7 @@
       "beam_min_weight_stiffness",
       "beam_min_weight_strength"
     ],
-    "application": "Polyimide matrix CFRP for sustained 300°C service in engine nacelles and missile structures."
+    "application": "Polyimide matrix CFRP for sustained 300\u00b0C service in engine nacelles and missile structures."
   },
   {
     "name": "Carbon/Cyanate Ester (UD)",
@@ -4458,7 +4458,7 @@
     "application": "Continuous glass fibre in nylon for additively manufactured tooling and end-use parts."
   },
   {
-    "name": "CFRP Filament Wound Tube (±55°)",
+    "name": "CFRP Filament Wound Tube (\u00b155\u00b0)",
     "E1": 30,
     "E2": 30,
     "G12": 40,
@@ -4474,7 +4474,7 @@
     "application": "Hoop-dominant filament wound CFRP tube for pressure vessels and torque shafts."
   },
   {
-    "name": "GRP Filament Wound Pipe (±55°)",
+    "name": "GRP Filament Wound Pipe (\u00b155\u00b0)",
     "E1": 18,
     "E2": 18,
     "G12": 10,
@@ -4849,5 +4849,3503 @@
     "Cp": 870,
     "tags": [],
     "application": "Next-gen oxide CMC for industrial gas turbine combustor liners and exhaust nozzles."
+  },
+  {
+    "name": "E-Glass/Epoxy Vf=40% UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 32.0,
+    "E2": 8.0,
+    "G12": 3.5,
+    "nu12": 0.28,
+    "rho": 1750.0,
+    "kappa": 0.35,
+    "Cp": 900.0,
+    "sigma_t": 650.0,
+    "sigma_f": 650.0,
+    "cost_per_kg": 3.0,
+    "Cm": 3.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade E-Glass/Epoxy Vf=40% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 32.0 GPa and density of 1750.0 kg/m\u00b3.",
+    "application": "Advanced grade E-Glass/Epoxy Vf=40% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 32.0 GPa and density of 1750.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "E-Glass/Epoxy Vf=50% UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 40.0,
+    "E2": 10.0,
+    "G12": 4.0,
+    "nu12": 0.28,
+    "rho": 1900.0,
+    "kappa": 0.35,
+    "Cp": 900.0,
+    "sigma_t": 780.0,
+    "sigma_f": 780.0,
+    "cost_per_kg": 3.5,
+    "Cm": 3.5,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade E-Glass/Epoxy Vf=50% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 40.0 GPa and density of 1900.0 kg/m\u00b3.",
+    "application": "Advanced grade E-Glass/Epoxy Vf=50% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 40.0 GPa and density of 1900.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "E-Glass/Epoxy Vf=60% UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 48.0,
+    "E2": 12.0,
+    "G12": 4.5,
+    "nu12": 0.27,
+    "rho": 2000.0,
+    "kappa": 0.36,
+    "Cp": 880.0,
+    "sigma_t": 900.0,
+    "sigma_f": 900.0,
+    "cost_per_kg": 4.0,
+    "Cm": 4.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade E-Glass/Epoxy Vf=60% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 48.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "application": "Advanced grade E-Glass/Epoxy Vf=60% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 48.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "E-Glass/Vinylester UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 38.0,
+    "E2": 9.0,
+    "G12": 3.8,
+    "nu12": 0.28,
+    "rho": 1850.0,
+    "kappa": 0.34,
+    "Cp": 900.0,
+    "sigma_t": 720.0,
+    "sigma_f": 720.0,
+    "cost_per_kg": 2.5,
+    "Cm": 2.5,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade E-Glass/Vinylester UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 38.0 GPa and density of 1850.0 kg/m\u00b3.",
+    "application": "Advanced grade E-Glass/Vinylester UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 38.0 GPa and density of 1850.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "E-Glass/Polyurethane UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 36.0,
+    "E2": 9.0,
+    "G12": 3.6,
+    "nu12": 0.28,
+    "rho": 1800.0,
+    "kappa": 0.34,
+    "Cp": 910.0,
+    "sigma_t": 680.0,
+    "sigma_f": 680.0,
+    "cost_per_kg": 2.8,
+    "Cm": 2.8,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade E-Glass/Polyurethane UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 36.0 GPa and density of 1800.0 kg/m\u00b3.",
+    "application": "Advanced grade E-Glass/Polyurethane UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 36.0 GPa and density of 1800.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "S2-Glass/Epoxy Vf=50% UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 52.0,
+    "E2": 14.0,
+    "G12": 5.5,
+    "nu12": 0.27,
+    "rho": 1980.0,
+    "kappa": 0.38,
+    "Cp": 880.0,
+    "sigma_t": 1550.0,
+    "sigma_f": 1550.0,
+    "cost_per_kg": 18.0,
+    "Cm": 18.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy",
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy",
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade S2-Glass/Epoxy Vf=50% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 52.0 GPa and density of 1980.0 kg/m\u00b3.",
+    "application": "Advanced grade S2-Glass/Epoxy Vf=50% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 52.0 GPa and density of 1980.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "S2-Glass/Epoxy Vf=60% UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 62.0,
+    "E2": 16.0,
+    "G12": 6.0,
+    "nu12": 0.26,
+    "rho": 2050.0,
+    "kappa": 0.39,
+    "Cp": 870.0,
+    "sigma_t": 1700.0,
+    "sigma_f": 1700.0,
+    "cost_per_kg": 20.0,
+    "Cm": 20.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy",
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy",
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade S2-Glass/Epoxy Vf=60% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 62.0 GPa and density of 2050.0 kg/m\u00b3.",
+    "application": "Advanced grade S2-Glass/Epoxy Vf=60% UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 62.0 GPa and density of 2050.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "S2-Glass/PEEK UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 58.0,
+    "E2": 15.0,
+    "G12": 5.8,
+    "nu12": 0.27,
+    "rho": 2000.0,
+    "kappa": 0.4,
+    "Cp": 860.0,
+    "sigma_t": 1600.0,
+    "sigma_f": 1600.0,
+    "cost_per_kg": 45.0,
+    "Cm": 45.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade S2-Glass/PEEK UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 58.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "application": "Advanced grade S2-Glass/PEEK UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 58.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "R-Glass/Epoxy UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 55.0,
+    "E2": 14.0,
+    "G12": 5.2,
+    "nu12": 0.27,
+    "rho": 1970.0,
+    "kappa": 0.38,
+    "Cp": 875.0,
+    "sigma_t": 1400.0,
+    "sigma_f": 1400.0,
+    "cost_per_kg": 15.0,
+    "Cm": 15.0,
+    "alpha": 0.38,
+    "tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade R-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 55.0 GPa and density of 1970.0 kg/m\u00b3.",
+    "application": "Advanced grade R-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 55.0 GPa and density of 1970.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "HiPer-tex W2020/Epoxy UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 65.0,
+    "E2": 16.0,
+    "G12": 6.5,
+    "nu12": 0.26,
+    "rho": 2050.0,
+    "kappa": 0.4,
+    "Cp": 865.0,
+    "sigma_t": 1800.0,
+    "sigma_f": 1800.0,
+    "cost_per_kg": 25.0,
+    "Cm": 25.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy",
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "spring_min_weight_energy",
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade HiPer-tex W2020/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 65.0 GPa and density of 2050.0 kg/m\u00b3.",
+    "application": "Advanced grade HiPer-tex W2020/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 65.0 GPa and density of 2050.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Woven E-Glass/Epoxy 2x2 Twill",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 22.0,
+    "E2": 22.0,
+    "G12": 4.0,
+    "nu12": 0.15,
+    "rho": 1850.0,
+    "kappa": 0.34,
+    "Cp": 900.0,
+    "sigma_t": 450.0,
+    "sigma_f": 450.0,
+    "cost_per_kg": 4.0,
+    "Cm": 4.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Woven E-Glass/Epoxy 2x2 Twill belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 22.0 GPa and density of 1850.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven E-Glass/Epoxy 2x2 Twill belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 22.0 GPa and density of 1850.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Woven S2-Glass/Epoxy Plain",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 28.0,
+    "E2": 28.0,
+    "G12": 5.0,
+    "nu12": 0.15,
+    "rho": 1950.0,
+    "kappa": 0.37,
+    "Cp": 880.0,
+    "sigma_t": 600.0,
+    "sigma_f": 600.0,
+    "cost_per_kg": 22.0,
+    "Cm": 22.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_weight_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Woven S2-Glass/Epoxy Plain belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 28.0 GPa and density of 1950.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven S2-Glass/Epoxy Plain belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 28.0 GPa and density of 1950.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "NCF E-Glass/Epoxy Biaxial",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 20.0,
+    "E2": 20.0,
+    "G12": 8.0,
+    "nu12": 0.15,
+    "rho": 1870.0,
+    "kappa": 0.34,
+    "Cp": 895.0,
+    "sigma_t": 400.0,
+    "sigma_f": 400.0,
+    "cost_per_kg": 5.0,
+    "Cm": 5.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade NCF E-Glass/Epoxy Biaxial belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 20.0 GPa and density of 1870.0 kg/m\u00b3.",
+    "application": "Advanced grade NCF E-Glass/Epoxy Biaxial belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 20.0 GPa and density of 1870.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Pultruded E-Glass/Polyester Square",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 35.0,
+    "E2": 10.0,
+    "G12": 3.5,
+    "nu12": 0.28,
+    "rho": 1850.0,
+    "kappa": 0.34,
+    "Cp": 900.0,
+    "sigma_t": 600.0,
+    "sigma_f": 600.0,
+    "cost_per_kg": 2.0,
+    "Cm": 2.0,
+    "alpha": 0.35,
+    "tags": [
+      "column_min_cost_buckling",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "column_min_cost_buckling",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Pultruded E-Glass/Polyester Square belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 35.0 GPa and density of 1850.0 kg/m\u00b3.",
+    "application": "Advanced grade Pultruded E-Glass/Polyester Square belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 35.0 GPa and density of 1850.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Pultruded E-Glass/Vinylester I-Section",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 36.0,
+    "E2": 10.0,
+    "G12": 3.6,
+    "nu12": 0.28,
+    "rho": 1860.0,
+    "kappa": 0.34,
+    "Cp": 900.0,
+    "sigma_t": 620.0,
+    "sigma_f": 620.0,
+    "cost_per_kg": 2.2,
+    "Cm": 2.2,
+    "alpha": 0.35,
+    "tags": [
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Pultruded E-Glass/Vinylester I-Section belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 36.0 GPa and density of 1860.0 kg/m\u00b3.",
+    "application": "Advanced grade Pultruded E-Glass/Vinylester I-Section belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 36.0 GPa and density of 1860.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "GFRP/Phenolic UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 34.0,
+    "E2": 9.0,
+    "G12": 3.4,
+    "nu12": 0.28,
+    "rho": 1820.0,
+    "kappa": 0.33,
+    "Cp": 910.0,
+    "sigma_t": 580.0,
+    "sigma_f": 580.0,
+    "cost_per_kg": 3.0,
+    "Cm": 3.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade GFRP/Phenolic UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 34.0 GPa and density of 1820.0 kg/m\u00b3.",
+    "application": "Advanced grade GFRP/Phenolic UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 34.0 GPa and density of 1820.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "D-Glass/Epoxy UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 22.0,
+    "E2": 6.0,
+    "G12": 2.5,
+    "nu12": 0.3,
+    "rho": 1750.0,
+    "kappa": 0.3,
+    "Cp": 920.0,
+    "sigma_t": 420.0,
+    "sigma_f": 420.0,
+    "cost_per_kg": 6.0,
+    "Cm": 6.0,
+    "alpha": 0.3,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade D-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 22.0 GPa and density of 1750.0 kg/m\u00b3.",
+    "application": "Advanced grade D-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 22.0 GPa and density of 1750.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "C-Glass/Epoxy UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 30.0,
+    "E2": 8.0,
+    "G12": 3.2,
+    "nu12": 0.29,
+    "rho": 1800.0,
+    "kappa": 0.32,
+    "Cp": 910.0,
+    "sigma_t": 500.0,
+    "sigma_f": 500.0,
+    "cost_per_kg": 5.0,
+    "Cm": 5.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade C-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 30.0 GPa and density of 1800.0 kg/m\u00b3.",
+    "application": "Advanced grade C-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 30.0 GPa and density of 1800.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Woven C-Glass/Epoxy Plain",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 18.0,
+    "E2": 18.0,
+    "G12": 3.5,
+    "nu12": 0.15,
+    "rho": 1780.0,
+    "kappa": 0.31,
+    "Cp": 915.0,
+    "sigma_t": 350.0,
+    "sigma_f": 350.0,
+    "cost_per_kg": 5.5,
+    "Cm": 5.5,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Woven C-Glass/Epoxy Plain belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 18.0 GPa and density of 1780.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven C-Glass/Epoxy Plain belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 18.0 GPa and density of 1780.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Basalt/Epoxy UD Vf=45%",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 50.0,
+    "E2": 12.0,
+    "G12": 4.8,
+    "nu12": 0.28,
+    "rho": 1950.0,
+    "kappa": 0.36,
+    "Cp": 890.0,
+    "sigma_t": 1100.0,
+    "sigma_f": 1100.0,
+    "cost_per_kg": 8.0,
+    "Cm": 8.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_weight_strength",
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Basalt/Epoxy UD Vf=45% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 50.0 GPa and density of 1950.0 kg/m\u00b3.",
+    "application": "Advanced grade Basalt/Epoxy UD Vf=45% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 50.0 GPa and density of 1950.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Basalt/Epoxy UD Vf=55%",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 60.0,
+    "E2": 14.0,
+    "G12": 5.5,
+    "nu12": 0.27,
+    "rho": 2000.0,
+    "kappa": 0.37,
+    "Cp": 880.0,
+    "sigma_t": 1250.0,
+    "sigma_f": 1250.0,
+    "cost_per_kg": 9.0,
+    "Cm": 9.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_weight_strength",
+      "beam_min_cost_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "beam_min_cost_strength"
+    ],
+    "description": "Advanced grade Basalt/Epoxy UD Vf=55% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 60.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "application": "Advanced grade Basalt/Epoxy UD Vf=55% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 60.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Basalt/Polyester UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 45.0,
+    "E2": 11.0,
+    "G12": 4.5,
+    "nu12": 0.28,
+    "rho": 1920.0,
+    "kappa": 0.35,
+    "Cp": 895.0,
+    "sigma_t": 950.0,
+    "sigma_f": 950.0,
+    "cost_per_kg": 6.0,
+    "Cm": 6.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Basalt/Polyester UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 45.0 GPa and density of 1920.0 kg/m\u00b3.",
+    "application": "Advanced grade Basalt/Polyester UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 45.0 GPa and density of 1920.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Basalt/Vinylester UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 48.0,
+    "E2": 12.0,
+    "G12": 4.7,
+    "nu12": 0.28,
+    "rho": 1940.0,
+    "kappa": 0.36,
+    "Cp": 890.0,
+    "sigma_t": 1050.0,
+    "sigma_f": 1050.0,
+    "cost_per_kg": 7.0,
+    "Cm": 7.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Basalt/Vinylester UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 48.0 GPa and density of 1940.0 kg/m\u00b3.",
+    "application": "Advanced grade Basalt/Vinylester UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 48.0 GPa and density of 1940.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Woven Basalt/Epoxy Plain",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 28.0,
+    "E2": 28.0,
+    "G12": 5.2,
+    "nu12": 0.15,
+    "rho": 1960.0,
+    "kappa": 0.36,
+    "Cp": 885.0,
+    "sigma_t": 550.0,
+    "sigma_f": 550.0,
+    "cost_per_kg": 9.0,
+    "Cm": 9.0,
+    "alpha": 0.4,
+    "tags": [
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Woven Basalt/Epoxy Plain belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 28.0 GPa and density of 1960.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven Basalt/Epoxy Plain belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 28.0 GPa and density of 1960.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "ECR-Glass/Epoxy UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 42.0,
+    "E2": 10.0,
+    "G12": 4.2,
+    "nu12": 0.28,
+    "rho": 1880.0,
+    "kappa": 0.35,
+    "Cp": 895.0,
+    "sigma_t": 850.0,
+    "sigma_f": 850.0,
+    "cost_per_kg": 5.0,
+    "Cm": 5.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade ECR-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 42.0 GPa and density of 1880.0 kg/m\u00b3.",
+    "application": "Advanced grade ECR-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 42.0 GPa and density of 1880.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "AR-Glass/Epoxy UD",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 35.0,
+    "E2": 9.0,
+    "G12": 3.5,
+    "nu12": 0.28,
+    "rho": 1820.0,
+    "kappa": 0.33,
+    "Cp": 910.0,
+    "sigma_t": 700.0,
+    "sigma_f": 700.0,
+    "cost_per_kg": 6.0,
+    "Cm": 6.0,
+    "alpha": 0.35,
+    "tags": [
+      "beam_min_cost_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength"
+    ],
+    "description": "Advanced grade AR-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 35.0 GPa and density of 1820.0 kg/m\u00b3.",
+    "application": "Advanced grade AR-Glass/Epoxy UD belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 35.0 GPa and density of 1820.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "UHMWPE/Epoxy UD Vf=40%",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 85.0,
+    "E2": 3.0,
+    "G12": 0.9,
+    "nu12": 0.34,
+    "rho": 960.0,
+    "kappa": 0.42,
+    "Cp": 1800.0,
+    "sigma_t": 1800.0,
+    "sigma_f": 1800.0,
+    "cost_per_kg": 7.0,
+    "Cm": 7.0,
+    "alpha": 0.25,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade UHMWPE/Epoxy UD Vf=40% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 85.0 GPa and density of 960.0 kg/m\u00b3.",
+    "application": "Advanced grade UHMWPE/Epoxy UD Vf=40% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 85.0 GPa and density of 960.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "UHMWPE/Epoxy UD Vf=50%",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 100.0,
+    "E2": 3.5,
+    "G12": 1.0,
+    "nu12": 0.34,
+    "rho": 970.0,
+    "kappa": 0.44,
+    "Cp": 1780.0,
+    "sigma_t": 2200.0,
+    "sigma_f": 2200.0,
+    "cost_per_kg": 8.0,
+    "Cm": 8.0,
+    "alpha": 0.25,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade UHMWPE/Epoxy UD Vf=50% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 100.0 GPa and density of 970.0 kg/m\u00b3.",
+    "application": "Advanced grade UHMWPE/Epoxy UD Vf=50% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 100.0 GPa and density of 970.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "UHMWPE/Epoxy UD Vf=60%",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 115.0,
+    "E2": 4.0,
+    "G12": 1.1,
+    "nu12": 0.33,
+    "rho": 980.0,
+    "kappa": 0.46,
+    "Cp": 1760.0,
+    "sigma_t": 2600.0,
+    "sigma_f": 2600.0,
+    "cost_per_kg": 9.0,
+    "Cm": 9.0,
+    "alpha": 0.25,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade UHMWPE/Epoxy UD Vf=60% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 115.0 GPa and density of 980.0 kg/m\u00b3.",
+    "application": "Advanced grade UHMWPE/Epoxy UD Vf=60% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 115.0 GPa and density of 980.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Dyneema SK60/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 87.0,
+    "E2": 3.2,
+    "G12": 0.95,
+    "nu12": 0.34,
+    "rho": 965.0,
+    "kappa": 0.43,
+    "Cp": 1790.0,
+    "sigma_t": 1900.0,
+    "sigma_f": 1900.0,
+    "cost_per_kg": 12.0,
+    "Cm": 12.0,
+    "alpha": 0.25,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade Dyneema SK60/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 87.0 GPa and density of 965.0 kg/m\u00b3.",
+    "application": "Advanced grade Dyneema SK60/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 87.0 GPa and density of 965.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Dyneema SK90/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 120.0,
+    "E2": 3.8,
+    "G12": 1.1,
+    "nu12": 0.33,
+    "rho": 975.0,
+    "kappa": 0.45,
+    "Cp": 1770.0,
+    "sigma_t": 2700.0,
+    "sigma_f": 2700.0,
+    "cost_per_kg": 22.0,
+    "Cm": 22.0,
+    "alpha": 0.25,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade Dyneema SK90/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 120.0 GPa and density of 975.0 kg/m\u00b3.",
+    "application": "Advanced grade Dyneema SK90/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 120.0 GPa and density of 975.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Zylon PBO/Epoxy UD Vf=50%",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 180.0,
+    "E2": 4.0,
+    "G12": 2.2,
+    "nu12": 0.3,
+    "rho": 1560.0,
+    "kappa": 0.2,
+    "Cp": 1200.0,
+    "sigma_t": 3500.0,
+    "sigma_f": 3500.0,
+    "cost_per_kg": 45.0,
+    "Cm": 45.0,
+    "alpha": 0.06,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Zylon PBO/Epoxy UD Vf=50% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 180.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "application": "Advanced grade Zylon PBO/Epoxy UD Vf=50% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 180.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Zylon PBO/Epoxy UD Vf=60%",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 210.0,
+    "E2": 4.5,
+    "G12": 2.5,
+    "nu12": 0.29,
+    "rho": 1580.0,
+    "kappa": 0.21,
+    "Cp": 1190.0,
+    "sigma_t": 4000.0,
+    "sigma_f": 4000.0,
+    "cost_per_kg": 50.0,
+    "Cm": 50.0,
+    "alpha": 0.06,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Zylon PBO/Epoxy UD Vf=60% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 210.0 GPa and density of 1580.0 kg/m\u00b3.",
+    "application": "Advanced grade Zylon PBO/Epoxy UD Vf=60% belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 210.0 GPa and density of 1580.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Vectran HS/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 75.0,
+    "E2": 3.5,
+    "G12": 1.8,
+    "nu12": 0.35,
+    "rho": 1400.0,
+    "kappa": 0.25,
+    "Cp": 1100.0,
+    "sigma_t": 2200.0,
+    "sigma_f": 2200.0,
+    "cost_per_kg": 60.0,
+    "Cm": 60.0,
+    "alpha": 0.04,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade Vectran HS/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 75.0 GPa and density of 1400.0 kg/m\u00b3.",
+    "application": "Advanced grade Vectran HS/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 75.0 GPa and density of 1400.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Vectran HT/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 103.0,
+    "E2": 4.0,
+    "G12": 2.0,
+    "nu12": 0.33,
+    "rho": 1410.0,
+    "kappa": 0.26,
+    "Cp": 1090.0,
+    "sigma_t": 2900.0,
+    "sigma_f": 2900.0,
+    "cost_per_kg": 70.0,
+    "Cm": 70.0,
+    "alpha": 0.04,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Vectran HT/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 103.0 GPa and density of 1410.0 kg/m\u00b3.",
+    "application": "Advanced grade Vectran HT/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 103.0 GPa and density of 1410.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Technora T240/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 70.0,
+    "E2": 3.8,
+    "G12": 1.9,
+    "nu12": 0.35,
+    "rho": 1390.0,
+    "kappa": 0.24,
+    "Cp": 1150.0,
+    "sigma_t": 2100.0,
+    "sigma_f": 2100.0,
+    "cost_per_kg": 35.0,
+    "Cm": 35.0,
+    "alpha": 0.04,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Technora T240/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 70.0 GPa and density of 1390.0 kg/m\u00b3.",
+    "application": "Advanced grade Technora T240/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 70.0 GPa and density of 1390.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Twaron CT709/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 80.0,
+    "E2": 4.0,
+    "G12": 2.0,
+    "nu12": 0.34,
+    "rho": 1440.0,
+    "kappa": 0.25,
+    "Cp": 1130.0,
+    "sigma_t": 2400.0,
+    "sigma_f": 2400.0,
+    "cost_per_kg": 30.0,
+    "Cm": 30.0,
+    "alpha": 0.04,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Twaron CT709/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 80.0 GPa and density of 1440.0 kg/m\u00b3.",
+    "application": "Advanced grade Twaron CT709/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 80.0 GPa and density of 1440.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Kevlar 149/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 125.0,
+    "E2": 4.2,
+    "G12": 2.1,
+    "nu12": 0.33,
+    "rho": 1470.0,
+    "kappa": 0.26,
+    "Cp": 1100.0,
+    "sigma_t": 2000.0,
+    "sigma_f": 2000.0,
+    "cost_per_kg": 40.0,
+    "Cm": 40.0,
+    "alpha": 0.04,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Kevlar 149/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 125.0 GPa and density of 1470.0 kg/m\u00b3.",
+    "application": "Advanced grade Kevlar 149/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 125.0 GPa and density of 1470.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Woven Dyneema/Epoxy Plain",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 55.0,
+    "E2": 55.0,
+    "G12": 1.5,
+    "nu12": 0.2,
+    "rho": 970.0,
+    "kappa": 0.42,
+    "Cp": 1780.0,
+    "sigma_t": 1200.0,
+    "sigma_f": 1200.0,
+    "cost_per_kg": 18.0,
+    "Cm": 18.0,
+    "alpha": 0.25,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Woven Dyneema/Epoxy Plain belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 55.0 GPa and density of 970.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven Dyneema/Epoxy Plain belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 55.0 GPa and density of 970.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Woven Zylon/Epoxy Plain",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 90.0,
+    "E2": 90.0,
+    "G12": 3.0,
+    "nu12": 0.18,
+    "rho": 1560.0,
+    "kappa": 0.2,
+    "Cp": 1200.0,
+    "sigma_t": 1800.0,
+    "sigma_f": 1800.0,
+    "cost_per_kg": 55.0,
+    "Cm": 55.0,
+    "alpha": 0.06,
+    "tags": [
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Woven Zylon/Epoxy Plain belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 90.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven Zylon/Epoxy Plain belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 90.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "M5 Fibre/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 100.0,
+    "E2": 5.0,
+    "G12": 3.0,
+    "nu12": 0.33,
+    "rho": 1700.0,
+    "kappa": 0.28,
+    "Cp": 1050.0,
+    "sigma_t": 3500.0,
+    "sigma_f": 3500.0,
+    "cost_per_kg": 80.0,
+    "Cm": 80.0,
+    "alpha": 0.04,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade M5 Fibre/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 100.0 GPa and density of 1700.0 kg/m\u00b3.",
+    "application": "Advanced grade M5 Fibre/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 100.0 GPa and density of 1700.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Kevlar XP/Epoxy UD",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 70.0,
+    "E2": 3.8,
+    "G12": 1.9,
+    "nu12": 0.35,
+    "rho": 1440.0,
+    "kappa": 0.25,
+    "Cp": 1120.0,
+    "sigma_t": 2300.0,
+    "sigma_f": 2300.0,
+    "cost_per_kg": 38.0,
+    "Cm": 38.0,
+    "alpha": 0.04,
+    "tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "tie_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Kevlar XP/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 70.0 GPa and density of 1440.0 kg/m\u00b3.",
+    "application": "Advanced grade Kevlar XP/Epoxy UD belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 70.0 GPa and density of 1440.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "Hemp/Epoxy UD Vf=35%",
+    "family": "Natural & Bio-Composites",
+    "E1": 25.0,
+    "E2": 6.0,
+    "G12": 2.2,
+    "nu12": 0.3,
+    "rho": 1100.0,
+    "kappa": 0.25,
+    "Cp": 1400.0,
+    "sigma_t": 280.0,
+    "sigma_f": 280.0,
+    "cost_per_kg": 2.0,
+    "Cm": 2.0,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Hemp/Epoxy UD Vf=35% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 25.0 GPa and density of 1100.0 kg/m\u00b3.",
+    "application": "Advanced grade Hemp/Epoxy UD Vf=35% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 25.0 GPa and density of 1100.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Hemp/Epoxy UD Vf=45%",
+    "family": "Natural & Bio-Composites",
+    "E1": 32.0,
+    "E2": 8.0,
+    "G12": 2.8,
+    "nu12": 0.29,
+    "rho": 1150.0,
+    "kappa": 0.26,
+    "Cp": 1380.0,
+    "sigma_t": 360.0,
+    "sigma_f": 360.0,
+    "cost_per_kg": 2.5,
+    "Cm": 2.5,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Hemp/Epoxy UD Vf=45% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 32.0 GPa and density of 1150.0 kg/m\u00b3.",
+    "application": "Advanced grade Hemp/Epoxy UD Vf=45% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 32.0 GPa and density of 1150.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Flax/Epoxy UD Vf=45%",
+    "family": "Natural & Bio-Composites",
+    "E1": 40.0,
+    "E2": 9.0,
+    "G12": 3.2,
+    "nu12": 0.29,
+    "rho": 1200.0,
+    "kappa": 0.27,
+    "Cp": 1350.0,
+    "sigma_t": 420.0,
+    "sigma_f": 420.0,
+    "cost_per_kg": 3.0,
+    "Cm": 3.0,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Flax/Epoxy UD Vf=45% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 40.0 GPa and density of 1200.0 kg/m\u00b3.",
+    "application": "Advanced grade Flax/Epoxy UD Vf=45% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 40.0 GPa and density of 1200.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Flax/Epoxy UD Vf=55%",
+    "family": "Natural & Bio-Composites",
+    "E1": 48.0,
+    "E2": 11.0,
+    "G12": 3.8,
+    "nu12": 0.28,
+    "rho": 1250.0,
+    "kappa": 0.28,
+    "Cp": 1330.0,
+    "sigma_t": 500.0,
+    "sigma_f": 500.0,
+    "cost_per_kg": 3.5,
+    "Cm": 3.5,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Flax/Epoxy UD Vf=55% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 48.0 GPa and density of 1250.0 kg/m\u00b3.",
+    "application": "Advanced grade Flax/Epoxy UD Vf=55% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 48.0 GPa and density of 1250.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Jute/Epoxy UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 20.0,
+    "E2": 5.0,
+    "G12": 2.0,
+    "nu12": 0.31,
+    "rho": 1100.0,
+    "kappa": 0.24,
+    "Cp": 1420.0,
+    "sigma_t": 220.0,
+    "sigma_f": 220.0,
+    "cost_per_kg": 1.5,
+    "Cm": 1.5,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Jute/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 20.0 GPa and density of 1100.0 kg/m\u00b3.",
+    "application": "Advanced grade Jute/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 20.0 GPa and density of 1100.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Kenaf/Epoxy UD Vf=45%",
+    "family": "Natural & Bio-Composites",
+    "E1": 32.0,
+    "E2": 7.0,
+    "G12": 2.5,
+    "nu12": 0.3,
+    "rho": 1180.0,
+    "kappa": 0.25,
+    "Cp": 1390.0,
+    "sigma_t": 320.0,
+    "sigma_f": 320.0,
+    "cost_per_kg": 2.0,
+    "Cm": 2.0,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Kenaf/Epoxy UD Vf=45% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 32.0 GPa and density of 1180.0 kg/m\u00b3.",
+    "application": "Advanced grade Kenaf/Epoxy UD Vf=45% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 32.0 GPa and density of 1180.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Bamboo/Epoxy Vf=50%",
+    "family": "Natural & Bio-Composites",
+    "E1": 25.0,
+    "E2": 6.0,
+    "G12": 2.2,
+    "nu12": 0.3,
+    "rho": 950.0,
+    "kappa": 0.3,
+    "Cp": 1500.0,
+    "sigma_t": 350.0,
+    "sigma_f": 350.0,
+    "cost_per_kg": 1.5,
+    "Cm": 1.5,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Bamboo/Epoxy Vf=50% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 25.0 GPa and density of 950.0 kg/m\u00b3.",
+    "application": "Advanced grade Bamboo/Epoxy Vf=50% belonging to the Natural & Bio-Composites family, offering an elastic modulus of 25.0 GPa and density of 950.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Bamboo/Polyester UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 18.0,
+    "E2": 5.0,
+    "G12": 1.8,
+    "nu12": 0.31,
+    "rho": 900.0,
+    "kappa": 0.28,
+    "Cp": 1520.0,
+    "sigma_t": 280.0,
+    "sigma_f": 280.0,
+    "cost_per_kg": 1.0,
+    "Cm": 1.0,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Bamboo/Polyester UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 18.0 GPa and density of 900.0 kg/m\u00b3.",
+    "application": "Advanced grade Bamboo/Polyester UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 18.0 GPa and density of 900.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Sisal/Epoxy UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 18.0,
+    "E2": 4.0,
+    "G12": 1.6,
+    "nu12": 0.32,
+    "rho": 1080.0,
+    "kappa": 0.23,
+    "Cp": 1430.0,
+    "sigma_t": 200.0,
+    "sigma_f": 200.0,
+    "cost_per_kg": 1.5,
+    "Cm": 1.5,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength"
+    ],
+    "description": "Advanced grade Sisal/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 18.0 GPa and density of 1080.0 kg/m\u00b3.",
+    "application": "Advanced grade Sisal/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 18.0 GPa and density of 1080.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Coir/Epoxy UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 8.0,
+    "E2": 2.0,
+    "G12": 0.8,
+    "nu12": 0.35,
+    "rho": 1050.0,
+    "kappa": 0.22,
+    "Cp": 1450.0,
+    "sigma_t": 120.0,
+    "sigma_f": 120.0,
+    "cost_per_kg": 1.0,
+    "Cm": 1.0,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Coir/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 8.0 GPa and density of 1050.0 kg/m\u00b3.",
+    "application": "Advanced grade Coir/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 8.0 GPa and density of 1050.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Recycled CFRP/Epoxy Chopped",
+    "family": "Natural & Bio-Composites",
+    "E1": 30.0,
+    "E2": 30.0,
+    "G12": 11.0,
+    "nu12": 0.3,
+    "rho": 1500.0,
+    "kappa": 0.8,
+    "Cp": 900.0,
+    "sigma_t": 300.0,
+    "sigma_f": 300.0,
+    "cost_per_kg": 15.0,
+    "Cm": 15.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Recycled CFRP/Epoxy Chopped belonging to the Natural & Bio-Composites family, offering an elastic modulus of 30.0 GPa and density of 1500.0 kg/m\u00b3.",
+    "application": "Advanced grade Recycled CFRP/Epoxy Chopped belonging to the Natural & Bio-Composites family, offering an elastic modulus of 30.0 GPa and density of 1500.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Recycled CFRP/Epoxy UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 80.0,
+    "E2": 6.0,
+    "G12": 4.0,
+    "nu12": 0.3,
+    "rho": 1520.0,
+    "kappa": 0.85,
+    "Cp": 890.0,
+    "sigma_t": 700.0,
+    "sigma_f": 700.0,
+    "cost_per_kg": 18.0,
+    "Cm": 18.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Recycled CFRP/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 80.0 GPa and density of 1520.0 kg/m\u00b3.",
+    "application": "Advanced grade Recycled CFRP/Epoxy UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 80.0 GPa and density of 1520.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Bio-Epoxy/Flax UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 28.0,
+    "E2": 6.0,
+    "G12": 2.5,
+    "nu12": 0.32,
+    "rho": 1100.0,
+    "kappa": 0.26,
+    "Cp": 1360.0,
+    "sigma_t": 280.0,
+    "sigma_f": 280.0,
+    "cost_per_kg": 4.0,
+    "Cm": 4.0,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "beam_min_cost_stiffness"
+    ],
+    "description": "Advanced grade Bio-Epoxy/Flax UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 28.0 GPa and density of 1100.0 kg/m\u00b3.",
+    "application": "Advanced grade Bio-Epoxy/Flax UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 28.0 GPa and density of 1100.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "PLA/Flax UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 22.0,
+    "E2": 5.0,
+    "G12": 2.0,
+    "nu12": 0.33,
+    "rho": 1250.0,
+    "kappa": 0.2,
+    "Cp": 1300.0,
+    "sigma_t": 200.0,
+    "sigma_f": 200.0,
+    "cost_per_kg": 3.5,
+    "Cm": 3.5,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength"
+    ],
+    "description": "Advanced grade PLA/Flax UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 22.0 GPa and density of 1250.0 kg/m\u00b3.",
+    "application": "Advanced grade PLA/Flax UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 22.0 GPa and density of 1250.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "Cotton/Polyester UD",
+    "family": "Natural & Bio-Composites",
+    "E1": 12.0,
+    "E2": 3.0,
+    "G12": 1.2,
+    "nu12": 0.35,
+    "rho": 1050.0,
+    "kappa": 0.22,
+    "Cp": 1450.0,
+    "sigma_t": 150.0,
+    "sigma_f": 150.0,
+    "cost_per_kg": 1.0,
+    "Cm": 1.0,
+    "alpha": 0.25,
+    "tags": [
+      "beam_min_cost_strength",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_strength",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Cotton/Polyester UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 12.0 GPa and density of 1050.0 kg/m\u00b3.",
+    "application": "Advanced grade Cotton/Polyester UD belonging to the Natural & Bio-Composites family, offering an elastic modulus of 12.0 GPa and density of 1050.0 kg/m\u00b3.",
+    "material_family": "Natural & Bio-Composites"
+  },
+  {
+    "name": "HTS YBCO Tape/Epoxy",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 120.0,
+    "E2": 40.0,
+    "G12": 15.0,
+    "nu12": 0.3,
+    "rho": 5500.0,
+    "kappa": 2.0,
+    "Cp": 300.0,
+    "sigma_t": 200.0,
+    "sigma_f": 200.0,
+    "cost_per_kg": 5000.0,
+    "Cm": 5000.0,
+    "alpha": 15.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade HTS YBCO Tape/Epoxy belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 120.0 GPa and density of 5500.0 kg/m\u00b3.",
+    "application": "Advanced grade HTS YBCO Tape/Epoxy belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 120.0 GPa and density of 5500.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Nb-Ti/Copper Composite",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 100.0,
+    "E2": 100.0,
+    "G12": 38.0,
+    "nu12": 0.3,
+    "rho": 6500.0,
+    "kappa": 100.0,
+    "Cp": 380.0,
+    "sigma_t": 800.0,
+    "sigma_f": 800.0,
+    "cost_per_kg": 800.0,
+    "Cm": 800.0,
+    "alpha": 16.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Nb-Ti/Copper Composite belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 100.0 GPa and density of 6500.0 kg/m\u00b3.",
+    "application": "Advanced grade Nb-Ti/Copper Composite belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 100.0 GPa and density of 6500.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "MgB2/Silver Composite",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 80.0,
+    "E2": 80.0,
+    "G12": 30.0,
+    "nu12": 0.3,
+    "rho": 4500.0,
+    "kappa": 80.0,
+    "Cp": 350.0,
+    "sigma_t": 400.0,
+    "sigma_f": 400.0,
+    "cost_per_kg": 1200.0,
+    "Cm": 1200.0,
+    "alpha": 18.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade MgB2/Silver Composite belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 80.0 GPa and density of 4500.0 kg/m\u00b3.",
+    "application": "Advanced grade MgB2/Silver Composite belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 80.0 GPa and density of 4500.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "BSCCO/Silver Tape",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 90.0,
+    "E2": 90.0,
+    "G12": 34.0,
+    "nu12": 0.3,
+    "rho": 5800.0,
+    "kappa": 5.0,
+    "Cp": 320.0,
+    "sigma_t": 300.0,
+    "sigma_f": 300.0,
+    "cost_per_kg": 3000.0,
+    "Cm": 3000.0,
+    "alpha": 17.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade BSCCO/Silver Tape belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 90.0 GPa and density of 5800.0 kg/m\u00b3.",
+    "application": "Advanced grade BSCCO/Silver Tape belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 90.0 GPa and density of 5800.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Al/Diamond MMC",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 300.0,
+    "E2": 300.0,
+    "G12": 120.0,
+    "nu12": 0.24,
+    "rho": 3000.0,
+    "kappa": 550.0,
+    "Cp": 750.0,
+    "sigma_t": 400.0,
+    "sigma_f": 400.0,
+    "cost_per_kg": 800.0,
+    "Cm": 800.0,
+    "alpha": 5.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Al/Diamond MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 300.0 GPa and density of 3000.0 kg/m\u00b3.",
+    "application": "Advanced grade Al/Diamond MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 300.0 GPa and density of 3000.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Cu/Diamond MMC",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 400.0,
+    "E2": 400.0,
+    "G12": 160.0,
+    "nu12": 0.26,
+    "rho": 5500.0,
+    "kappa": 900.0,
+    "Cp": 520.0,
+    "sigma_t": 350.0,
+    "sigma_f": 350.0,
+    "cost_per_kg": 1200.0,
+    "Cm": 1200.0,
+    "alpha": 6.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Cu/Diamond MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 400.0 GPa and density of 5500.0 kg/m\u00b3.",
+    "application": "Advanced grade Cu/Diamond MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 400.0 GPa and density of 5500.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Copper-Clad CFRP",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 90.0,
+    "E2": 15.0,
+    "G12": 6.0,
+    "nu12": 0.3,
+    "rho": 3000.0,
+    "kappa": 45.0,
+    "Cp": 400.0,
+    "sigma_t": 600.0,
+    "sigma_f": 600.0,
+    "cost_per_kg": 200.0,
+    "Cm": 200.0,
+    "alpha": 8.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Copper-Clad CFRP belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 90.0 GPa and density of 3000.0 kg/m\u00b3.",
+    "application": "Advanced grade Copper-Clad CFRP belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 90.0 GPa and density of 3000.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Al/SiC Vf=40% MMC",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 120.0,
+    "E2": 120.0,
+    "G12": 48.0,
+    "nu12": 0.28,
+    "rho": 2800.0,
+    "kappa": 170.0,
+    "Cp": 800.0,
+    "sigma_t": 450.0,
+    "sigma_f": 450.0,
+    "cost_per_kg": 80.0,
+    "Cm": 80.0,
+    "alpha": 12.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Al/SiC Vf=40% MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 120.0 GPa and density of 2800.0 kg/m\u00b3.",
+    "application": "Advanced grade Al/SiC Vf=40% MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 120.0 GPa and density of 2800.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Al/SiC Vf=55% MMC",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 150.0,
+    "E2": 150.0,
+    "G12": 60.0,
+    "nu12": 0.27,
+    "rho": 2900.0,
+    "kappa": 190.0,
+    "Cp": 780.0,
+    "sigma_t": 500.0,
+    "sigma_f": 500.0,
+    "cost_per_kg": 100.0,
+    "Cm": 100.0,
+    "alpha": 11.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Al/SiC Vf=55% MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 150.0 GPa and density of 2900.0 kg/m\u00b3.",
+    "application": "Advanced grade Al/SiC Vf=55% MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 150.0 GPa and density of 2900.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Cu/SiC MMC",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 180.0,
+    "E2": 180.0,
+    "G12": 70.0,
+    "nu12": 0.28,
+    "rho": 6200.0,
+    "kappa": 250.0,
+    "Cp": 450.0,
+    "sigma_t": 400.0,
+    "sigma_f": 400.0,
+    "cost_per_kg": 300.0,
+    "Cm": 300.0,
+    "alpha": 14.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Cu/SiC MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 180.0 GPa and density of 6200.0 kg/m\u00b3.",
+    "application": "Advanced grade Cu/SiC MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 180.0 GPa and density of 6200.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Ag/CFRP Hybrid",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 110.0,
+    "E2": 20.0,
+    "G12": 8.0,
+    "nu12": 0.3,
+    "rho": 4000.0,
+    "kappa": 320.0,
+    "Cp": 450.0,
+    "sigma_t": 500.0,
+    "sigma_f": 500.0,
+    "cost_per_kg": 900.0,
+    "Cm": 900.0,
+    "alpha": 10.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Ag/CFRP Hybrid belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 110.0 GPa and density of 4000.0 kg/m\u00b3.",
+    "application": "Advanced grade Ag/CFRP Hybrid belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 110.0 GPa and density of 4000.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "OFHC Copper/Epoxy",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 120.0,
+    "E2": 120.0,
+    "G12": 45.0,
+    "nu12": 0.34,
+    "rho": 8960.0,
+    "kappa": 390.0,
+    "Cp": 385.0,
+    "sigma_t": 300.0,
+    "sigma_f": 300.0,
+    "cost_per_kg": 12.0,
+    "Cm": 12.0,
+    "alpha": 17.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade OFHC Copper/Epoxy belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 120.0 GPa and density of 8960.0 kg/m\u00b3.",
+    "application": "Advanced grade OFHC Copper/Epoxy belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 120.0 GPa and density of 8960.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Litz Wire/Epoxy Vf=60%",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 90.0,
+    "E2": 30.0,
+    "G12": 12.0,
+    "nu12": 0.32,
+    "rho": 7800.0,
+    "kappa": 320.0,
+    "Cp": 390.0,
+    "sigma_t": 400.0,
+    "sigma_f": 400.0,
+    "cost_per_kg": 25.0,
+    "Cm": 25.0,
+    "alpha": 17.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Litz Wire/Epoxy Vf=60% belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 90.0 GPa and density of 7800.0 kg/m\u00b3.",
+    "application": "Advanced grade Litz Wire/Epoxy Vf=60% belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 90.0 GPa and density of 7800.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "GLARE 3 Al/E-Glass",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 52.0,
+    "E2": 52.0,
+    "G12": 20.0,
+    "nu12": 0.33,
+    "rho": 2480.0,
+    "kappa": 60.0,
+    "Cp": 900.0,
+    "sigma_t": 480.0,
+    "sigma_f": 480.0,
+    "cost_per_kg": 120.0,
+    "Cm": 120.0,
+    "alpha": 12.0,
+    "tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade GLARE 3 Al/E-Glass belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 52.0 GPa and density of 2480.0 kg/m\u00b3.",
+    "application": "Advanced grade GLARE 3 Al/E-Glass belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 52.0 GPa and density of 2480.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "GLARE 6 Al/E-Glass",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 48.0,
+    "E2": 48.0,
+    "G12": 18.0,
+    "nu12": 0.33,
+    "rho": 2460.0,
+    "kappa": 58.0,
+    "Cp": 910.0,
+    "sigma_t": 460.0,
+    "sigma_f": 460.0,
+    "cost_per_kg": 115.0,
+    "Cm": 115.0,
+    "alpha": 12.0,
+    "tags": [
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade GLARE 6 Al/E-Glass belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 48.0 GPa and density of 2460.0 kg/m\u00b3.",
+    "application": "Advanced grade GLARE 6 Al/E-Glass belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 48.0 GPa and density of 2460.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "CARALL Vf=50%",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 80.0,
+    "E2": 40.0,
+    "G12": 18.0,
+    "nu12": 0.32,
+    "rho": 2200.0,
+    "kappa": 50.0,
+    "Cp": 880.0,
+    "sigma_t": 550.0,
+    "sigma_f": 550.0,
+    "cost_per_kg": 180.0,
+    "Cm": 180.0,
+    "alpha": 10.0,
+    "tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade CARALL Vf=50% belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 80.0 GPa and density of 2200.0 kg/m\u00b3.",
+    "application": "Advanced grade CARALL Vf=50% belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 80.0 GPa and density of 2200.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Ti/SiC MMC UD",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 220.0,
+    "E2": 160.0,
+    "G12": 65.0,
+    "nu12": 0.28,
+    "rho": 3800.0,
+    "kappa": 12.0,
+    "Cp": 550.0,
+    "sigma_t": 1200.0,
+    "sigma_f": 1200.0,
+    "cost_per_kg": 500.0,
+    "Cm": 500.0,
+    "alpha": 8.0,
+    "tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_strength",
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Ti/SiC MMC UD belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 220.0 GPa and density of 3800.0 kg/m\u00b3.",
+    "application": "Advanced grade Ti/SiC MMC UD belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 220.0 GPa and density of 3800.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Al/Al2O3 Particle MMC",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 95.0,
+    "E2": 95.0,
+    "G12": 38.0,
+    "nu12": 0.3,
+    "rho": 2750.0,
+    "kappa": 130.0,
+    "Cp": 850.0,
+    "sigma_t": 350.0,
+    "sigma_f": 350.0,
+    "cost_per_kg": 60.0,
+    "Cm": 60.0,
+    "alpha": 15.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Al/Al2O3 Particle MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 95.0 GPa and density of 2750.0 kg/m\u00b3.",
+    "application": "Advanced grade Al/Al2O3 Particle MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 95.0 GPa and density of 2750.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Mg/SiC MMC",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 80.0,
+    "E2": 80.0,
+    "G12": 32.0,
+    "nu12": 0.31,
+    "rho": 1900.0,
+    "kappa": 90.0,
+    "Cp": 950.0,
+    "sigma_t": 280.0,
+    "sigma_f": 280.0,
+    "cost_per_kg": 150.0,
+    "Cm": 150.0,
+    "alpha": 16.0,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Mg/SiC MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 80.0 GPa and density of 1900.0 kg/m\u00b3.",
+    "application": "Advanced grade Mg/SiC MMC belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 80.0 GPa and density of 1900.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Cu/W MMC Vf=30%",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 280.0,
+    "E2": 280.0,
+    "G12": 110.0,
+    "nu12": 0.28,
+    "rho": 13000.0,
+    "kappa": 200.0,
+    "Cp": 200.0,
+    "sigma_t": 500.0,
+    "sigma_f": 500.0,
+    "cost_per_kg": 400.0,
+    "Cm": 400.0,
+    "alpha": 12.0,
+    "tags": [
+      "em_max_field"
+    ],
+    "scenario_tags": [
+      "em_max_field"
+    ],
+    "description": "Advanced grade Cu/W MMC Vf=30% belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 280.0 GPa and density of 13000.0 kg/m\u00b3.",
+    "application": "Advanced grade Cu/W MMC Vf=30% belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 280.0 GPa and density of 13000.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Rohacell 31 PMI Foam",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.036,
+    "E2": 0.036,
+    "G12": 0.013,
+    "nu12": 0.35,
+    "rho": 32.0,
+    "kappa": 0.028,
+    "Cp": 1100.0,
+    "sigma_t": 0.8,
+    "sigma_f": 0.8,
+    "cost_per_kg": 80.0,
+    "Cm": 80.0,
+    "alpha": 0.03,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Rohacell 31 PMI Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.036 GPa and density of 32.0 kg/m\u00b3.",
+    "application": "Advanced grade Rohacell 31 PMI Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.036 GPa and density of 32.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Rohacell 51 PMI Foam",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.07,
+    "E2": 0.07,
+    "G12": 0.026,
+    "nu12": 0.35,
+    "rho": 52.0,
+    "kappa": 0.03,
+    "Cp": 1080.0,
+    "sigma_t": 1.7,
+    "sigma_f": 1.7,
+    "cost_per_kg": 90.0,
+    "Cm": 90.0,
+    "alpha": 0.03,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Rohacell 51 PMI Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.07 GPa and density of 52.0 kg/m\u00b3.",
+    "application": "Advanced grade Rohacell 51 PMI Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.07 GPa and density of 52.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Rohacell 200 PMI Foam",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.35,
+    "E2": 0.35,
+    "G12": 0.13,
+    "nu12": 0.35,
+    "rho": 205.0,
+    "kappa": 0.04,
+    "Cp": 1050.0,
+    "sigma_t": 7.0,
+    "sigma_f": 7.0,
+    "cost_per_kg": 150.0,
+    "Cm": 150.0,
+    "alpha": 0.03,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Rohacell 200 PMI Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.35 GPa and density of 205.0 kg/m\u00b3.",
+    "application": "Advanced grade Rohacell 200 PMI Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.35 GPa and density of 205.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Divinycell H45 PVC Foam",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.055,
+    "E2": 0.055,
+    "G12": 0.02,
+    "nu12": 0.32,
+    "rho": 45.0,
+    "kappa": 0.033,
+    "Cp": 1200.0,
+    "sigma_t": 1.1,
+    "sigma_f": 1.1,
+    "cost_per_kg": 30.0,
+    "Cm": 30.0,
+    "alpha": 0.03,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Divinycell H45 PVC Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.055 GPa and density of 45.0 kg/m\u00b3.",
+    "application": "Advanced grade Divinycell H45 PVC Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.055 GPa and density of 45.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Divinycell H130 PVC Foam",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.175,
+    "E2": 0.175,
+    "G12": 0.065,
+    "nu12": 0.32,
+    "rho": 130.0,
+    "kappa": 0.038,
+    "Cp": 1180.0,
+    "sigma_t": 3.8,
+    "sigma_f": 3.8,
+    "cost_per_kg": 45.0,
+    "Cm": 45.0,
+    "alpha": 0.03,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Divinycell H130 PVC Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.175 GPa and density of 130.0 kg/m\u00b3.",
+    "application": "Advanced grade Divinycell H130 PVC Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.175 GPa and density of 130.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Divinycell H200 PVC Foam",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.27,
+    "E2": 0.27,
+    "G12": 0.1,
+    "nu12": 0.32,
+    "rho": 200.0,
+    "kappa": 0.042,
+    "Cp": 1160.0,
+    "sigma_t": 5.9,
+    "sigma_f": 5.9,
+    "cost_per_kg": 60.0,
+    "Cm": 60.0,
+    "alpha": 0.03,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Divinycell H200 PVC Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.27 GPa and density of 200.0 kg/m\u00b3.",
+    "application": "Advanced grade Divinycell H200 PVC Foam belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.27 GPa and density of 200.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Aluminium Honeycomb 3pcf",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 1.5,
+    "E2": 1.5,
+    "G12": 0.6,
+    "nu12": 0.3,
+    "rho": 48.0,
+    "kappa": 8.0,
+    "Cp": 900.0,
+    "sigma_t": 2.4,
+    "sigma_f": 2.4,
+    "cost_per_kg": 120.0,
+    "Cm": 120.0,
+    "alpha": 20.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Aluminium Honeycomb 3pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 1.5 GPa and density of 48.0 kg/m\u00b3.",
+    "application": "Advanced grade Aluminium Honeycomb 3pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 1.5 GPa and density of 48.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Aluminium Honeycomb 6pcf",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 3.0,
+    "E2": 3.0,
+    "G12": 1.2,
+    "nu12": 0.3,
+    "rho": 96.0,
+    "kappa": 12.0,
+    "Cp": 900.0,
+    "sigma_t": 5.5,
+    "sigma_f": 5.5,
+    "cost_per_kg": 140.0,
+    "Cm": 140.0,
+    "alpha": 20.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Aluminium Honeycomb 6pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 3.0 GPa and density of 96.0 kg/m\u00b3.",
+    "application": "Advanced grade Aluminium Honeycomb 6pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 3.0 GPa and density of 96.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Nomex Honeycomb 2pcf",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.14,
+    "E2": 0.14,
+    "G12": 0.055,
+    "nu12": 0.3,
+    "rho": 32.0,
+    "kappa": 0.1,
+    "Cp": 1300.0,
+    "sigma_t": 1.0,
+    "sigma_f": 1.0,
+    "cost_per_kg": 200.0,
+    "Cm": 200.0,
+    "alpha": 0.04,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Nomex Honeycomb 2pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.14 GPa and density of 32.0 kg/m\u00b3.",
+    "application": "Advanced grade Nomex Honeycomb 2pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.14 GPa and density of 32.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Nomex Honeycomb 4pcf",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.28,
+    "E2": 0.28,
+    "G12": 0.11,
+    "nu12": 0.3,
+    "rho": 64.0,
+    "kappa": 0.12,
+    "Cp": 1280.0,
+    "sigma_t": 2.2,
+    "sigma_f": 2.2,
+    "cost_per_kg": 220.0,
+    "Cm": 220.0,
+    "alpha": 0.04,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Nomex Honeycomb 4pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.28 GPa and density of 64.0 kg/m\u00b3.",
+    "application": "Advanced grade Nomex Honeycomb 4pcf belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.28 GPa and density of 64.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Carbon Foam Core",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.3,
+    "E2": 0.3,
+    "G12": 0.12,
+    "nu12": 0.3,
+    "rho": 200.0,
+    "kappa": 2.0,
+    "Cp": 800.0,
+    "sigma_t": 3.0,
+    "sigma_f": 3.0,
+    "cost_per_kg": 150.0,
+    "Cm": 150.0,
+    "alpha": 1.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Carbon Foam Core belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.3 GPa and density of 200.0 kg/m\u00b3.",
+    "application": "Advanced grade Carbon Foam Core belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.3 GPa and density of 200.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "SiC Foam Core",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 1.5,
+    "E2": 1.5,
+    "G12": 0.6,
+    "nu12": 0.28,
+    "rho": 300.0,
+    "kappa": 15.0,
+    "Cp": 700.0,
+    "sigma_t": 8.0,
+    "sigma_f": 8.0,
+    "cost_per_kg": 300.0,
+    "Cm": 300.0,
+    "alpha": 2.0,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade SiC Foam Core belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 1.5 GPa and density of 300.0 kg/m\u00b3.",
+    "application": "Advanced grade SiC Foam Core belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 1.5 GPa and density of 300.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Aerogel/Glass Fibre Vf=10%",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.02,
+    "E2": 0.02,
+    "G12": 0.008,
+    "nu12": 0.25,
+    "rho": 150.0,
+    "kappa": 0.015,
+    "Cp": 1000.0,
+    "sigma_t": 0.5,
+    "sigma_f": 0.5,
+    "cost_per_kg": 50.0,
+    "Cm": 50.0,
+    "alpha": 0.03,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Aerogel/Glass Fibre Vf=10% belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.02 GPa and density of 150.0 kg/m\u00b3.",
+    "application": "Advanced grade Aerogel/Glass Fibre Vf=10% belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.02 GPa and density of 150.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Aerogel/Glass Fibre Vf=20%",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.04,
+    "E2": 0.04,
+    "G12": 0.015,
+    "nu12": 0.25,
+    "rho": 180.0,
+    "kappa": 0.018,
+    "Cp": 980.0,
+    "sigma_t": 1.0,
+    "sigma_f": 1.0,
+    "cost_per_kg": 60.0,
+    "Cm": 60.0,
+    "alpha": 0.03,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Aerogel/Glass Fibre Vf=20% belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.04 GPa and density of 180.0 kg/m\u00b3.",
+    "application": "Advanced grade Aerogel/Glass Fibre Vf=20% belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.04 GPa and density of 180.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Vacuum Insulation Panel Composite",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.01,
+    "E2": 0.01,
+    "G12": 0.004,
+    "nu12": 0.25,
+    "rho": 200.0,
+    "kappa": 0.005,
+    "Cp": 850.0,
+    "sigma_t": 0.3,
+    "sigma_f": 0.3,
+    "cost_per_kg": 100.0,
+    "Cm": 100.0,
+    "alpha": 0.05,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Vacuum Insulation Panel Composite belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.01 GPa and density of 200.0 kg/m\u00b3.",
+    "application": "Advanced grade Vacuum Insulation Panel Composite belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.01 GPa and density of 200.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Polyisocyanurate PIR Foam Vf=95%",
+    "family": "Foam, Core & Insulation Materials",
+    "E1": 0.008,
+    "E2": 0.008,
+    "G12": 0.003,
+    "nu12": 0.3,
+    "rho": 40.0,
+    "kappa": 0.023,
+    "Cp": 1400.0,
+    "sigma_t": 0.25,
+    "sigma_f": 0.25,
+    "cost_per_kg": 3.0,
+    "Cm": 3.0,
+    "alpha": 0.03,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Polyisocyanurate PIR Foam Vf=95% belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.008 GPa and density of 40.0 kg/m\u00b3.",
+    "application": "Advanced grade Polyisocyanurate PIR Foam Vf=95% belonging to the Foam, Core & Insulation Materials family, offering an elastic modulus of 0.008 GPa and density of 40.0 kg/m\u00b3.",
+    "material_family": "Foam, Core & Insulation Materials"
+  },
+  {
+    "name": "Oxide/Oxide CMC Nextel 312",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 70.0,
+    "E2": 70.0,
+    "G12": 28.0,
+    "nu12": 0.28,
+    "rho": 2700.0,
+    "kappa": 2.0,
+    "Cp": 900.0,
+    "sigma_t": 150.0,
+    "sigma_f": 150.0,
+    "cost_per_kg": 1500.0,
+    "Cm": 1500.0,
+    "alpha": 2.0,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Oxide/Oxide CMC Nextel 312 belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 70.0 GPa and density of 2700.0 kg/m\u00b3.",
+    "application": "Advanced grade Oxide/Oxide CMC Nextel 312 belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 70.0 GPa and density of 2700.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "Oxide/Oxide CMC Nextel 440",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 80.0,
+    "E2": 80.0,
+    "G12": 32.0,
+    "nu12": 0.27,
+    "rho": 2800.0,
+    "kappa": 2.5,
+    "Cp": 880.0,
+    "sigma_t": 180.0,
+    "sigma_f": 180.0,
+    "cost_per_kg": 1800.0,
+    "Cm": 1800.0,
+    "alpha": 2.0,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade Oxide/Oxide CMC Nextel 440 belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 80.0 GPa and density of 2800.0 kg/m\u00b3.",
+    "application": "Advanced grade Oxide/Oxide CMC Nextel 440 belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 80.0 GPa and density of 2800.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "C/SiC 2D Woven",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 90.0,
+    "E2": 90.0,
+    "G12": 36.0,
+    "nu12": 0.16,
+    "rho": 2200.0,
+    "kappa": 10.0,
+    "Cp": 750.0,
+    "sigma_t": 280.0,
+    "sigma_f": 280.0,
+    "cost_per_kg": 2000.0,
+    "Cm": 2000.0,
+    "alpha": 2.0,
+    "tags": [
+      "thermal_min_cost",
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost",
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade C/SiC 2D Woven belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 90.0 GPa and density of 2200.0 kg/m\u00b3.",
+    "application": "Advanced grade C/SiC 2D Woven belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 90.0 GPa and density of 2200.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "C/SiC UD",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 150.0,
+    "E2": 20.0,
+    "G12": 10.0,
+    "nu12": 0.25,
+    "rho": 2300.0,
+    "kappa": 12.0,
+    "Cp": 740.0,
+    "sigma_t": 350.0,
+    "sigma_f": 350.0,
+    "cost_per_kg": 2500.0,
+    "Cm": 2500.0,
+    "alpha": 2.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade C/SiC UD belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 150.0 GPa and density of 2300.0 kg/m\u00b3.",
+    "application": "Advanced grade C/SiC UD belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 150.0 GPa and density of 2300.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "SiC/SiC 2D Woven",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 200.0,
+    "E2": 200.0,
+    "G12": 80.0,
+    "nu12": 0.18,
+    "rho": 2700.0,
+    "kappa": 15.0,
+    "Cp": 700.0,
+    "sigma_t": 300.0,
+    "sigma_f": 300.0,
+    "cost_per_kg": 3000.0,
+    "Cm": 3000.0,
+    "alpha": 2.0,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade SiC/SiC 2D Woven belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 200.0 GPa and density of 2700.0 kg/m\u00b3.",
+    "application": "Advanced grade SiC/SiC 2D Woven belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 200.0 GPa and density of 2700.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "SiC/SiC UD",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 280.0,
+    "E2": 50.0,
+    "G12": 20.0,
+    "nu12": 0.22,
+    "rho": 2800.0,
+    "kappa": 18.0,
+    "Cp": 690.0,
+    "sigma_t": 450.0,
+    "sigma_f": 450.0,
+    "cost_per_kg": 3500.0,
+    "Cm": 3500.0,
+    "alpha": 2.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade SiC/SiC UD belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 280.0 GPa and density of 2800.0 kg/m\u00b3.",
+    "application": "Advanced grade SiC/SiC UD belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 280.0 GPa and density of 2800.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "BN/SiC CMC",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 60.0,
+    "E2": 60.0,
+    "G12": 24.0,
+    "nu12": 0.22,
+    "rho": 2400.0,
+    "kappa": 60.0,
+    "Cp": 800.0,
+    "sigma_t": 200.0,
+    "sigma_f": 200.0,
+    "cost_per_kg": 4000.0,
+    "Cm": 4000.0,
+    "alpha": 2.0,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade BN/SiC CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 60.0 GPa and density of 2400.0 kg/m\u00b3.",
+    "application": "Advanced grade BN/SiC CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 60.0 GPa and density of 2400.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "Al2O3/Al2O3 CMC",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 100.0,
+    "E2": 100.0,
+    "G12": 40.0,
+    "nu12": 0.25,
+    "rho": 3200.0,
+    "kappa": 5.0,
+    "Cp": 850.0,
+    "sigma_t": 250.0,
+    "sigma_f": 250.0,
+    "cost_per_kg": 2200.0,
+    "Cm": 2200.0,
+    "alpha": 2.0,
+    "tags": [
+      "thermal_min_cost",
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost",
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Al2O3/Al2O3 CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 100.0 GPa and density of 3200.0 kg/m\u00b3.",
+    "application": "Advanced grade Al2O3/Al2O3 CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 100.0 GPa and density of 3200.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "C/C-SiC 3D",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 80.0,
+    "E2": 80.0,
+    "G12": 30.0,
+    "nu12": 0.2,
+    "rho": 2100.0,
+    "kappa": 8.0,
+    "Cp": 780.0,
+    "sigma_t": 220.0,
+    "sigma_f": 220.0,
+    "cost_per_kg": 2800.0,
+    "Cm": 2800.0,
+    "alpha": 2.0,
+    "tags": [
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade C/C-SiC 3D belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 80.0 GPa and density of 2100.0 kg/m\u00b3.",
+    "application": "Advanced grade C/C-SiC 3D belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 80.0 GPa and density of 2100.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "SiC/BN/SiC Multilayer",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 220.0,
+    "E2": 220.0,
+    "G12": 88.0,
+    "nu12": 0.18,
+    "rho": 2650.0,
+    "kappa": 20.0,
+    "Cp": 710.0,
+    "sigma_t": 380.0,
+    "sigma_f": 380.0,
+    "cost_per_kg": 4500.0,
+    "Cm": 4500.0,
+    "alpha": 2.0,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "thermal_min_cost"
+    ],
+    "description": "Advanced grade SiC/BN/SiC Multilayer belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 220.0 GPa and density of 2650.0 kg/m\u00b3.",
+    "application": "Advanced grade SiC/BN/SiC Multilayer belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 220.0 GPa and density of 2650.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "HfC/SiC Ultra-HT CMC",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 350.0,
+    "E2": 100.0,
+    "G12": 40.0,
+    "nu12": 0.22,
+    "rho": 8100.0,
+    "kappa": 25.0,
+    "Cp": 300.0,
+    "sigma_t": 300.0,
+    "sigma_f": 300.0,
+    "cost_per_kg": 8000.0,
+    "Cm": 8000.0,
+    "alpha": 2.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade HfC/SiC Ultra-HT CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 350.0 GPa and density of 8100.0 kg/m\u00b3.",
+    "application": "Advanced grade HfC/SiC Ultra-HT CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 350.0 GPa and density of 8100.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "ZrB2/SiC CMC",
+    "family": "Ceramic Matrix Composites (CMC)",
+    "E1": 400.0,
+    "E2": 400.0,
+    "G12": 160.0,
+    "nu12": 0.2,
+    "rho": 5600.0,
+    "kappa": 60.0,
+    "Cp": 450.0,
+    "sigma_t": 350.0,
+    "sigma_f": 350.0,
+    "cost_per_kg": 6000.0,
+    "Cm": 6000.0,
+    "alpha": 2.0,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade ZrB2/SiC CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 400.0 GPa and density of 5600.0 kg/m\u00b3.",
+    "application": "Advanced grade ZrB2/SiC CMC belonging to the Ceramic Matrix Composites (CMC) family, offering an elastic modulus of 400.0 GPa and density of 5600.0 kg/m\u00b3.",
+    "material_family": "Ceramic Matrix Composites (CMC)"
+  },
+  {
+    "name": "S2-Glass/Epoxy Spring Grade Vf=55%",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 58.0,
+    "E2": 15.0,
+    "G12": 5.8,
+    "nu12": 0.27,
+    "rho": 1990.0,
+    "kappa": 0.38,
+    "Cp": 875.0,
+    "sigma_t": 1650.0,
+    "sigma_f": 1650.0,
+    "cost_per_kg": 22.0,
+    "Cm": 22.0,
+    "alpha": 0.4,
+    "tags": [
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade S2-Glass/Epoxy Spring Grade Vf=55% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 58.0 GPa and density of 1990.0 kg/m\u00b3.",
+    "application": "Advanced grade S2-Glass/Epoxy Spring Grade Vf=55% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 58.0 GPa and density of 1990.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "E-Glass/Epoxy Spring Grade Vf=60%",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 48.0,
+    "E2": 12.0,
+    "G12": 4.5,
+    "nu12": 0.27,
+    "rho": 2000.0,
+    "kappa": 0.36,
+    "Cp": 880.0,
+    "sigma_t": 900.0,
+    "sigma_f": 900.0,
+    "cost_per_kg": 4.0,
+    "Cm": 4.0,
+    "alpha": 0.35,
+    "tags": [
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade E-Glass/Epoxy Spring Grade Vf=60% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 48.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "application": "Advanced grade E-Glass/Epoxy Spring Grade Vf=60% belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 48.0 GPa and density of 2000.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Carbon/Glass Hybrid Spring",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 80.0,
+    "E2": 15.0,
+    "G12": 5.0,
+    "nu12": 0.29,
+    "rho": 1700.0,
+    "kappa": 0.5,
+    "Cp": 890.0,
+    "sigma_t": 1100.0,
+    "sigma_f": 1100.0,
+    "cost_per_kg": 30.0,
+    "Cm": 30.0,
+    "alpha": 0.5,
+    "tags": [
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade Carbon/Glass Hybrid Spring belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 80.0 GPa and density of 1700.0 kg/m\u00b3.",
+    "application": "Advanced grade Carbon/Glass Hybrid Spring belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 80.0 GPa and density of 1700.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "Ti-6Al-4V/SiC Spring Laminate",
+    "family": "Metal Matrix & Hybrid Composites (MMC/FML)",
+    "E1": 160.0,
+    "E2": 120.0,
+    "G12": 50.0,
+    "nu12": 0.3,
+    "rho": 3800.0,
+    "kappa": 7.0,
+    "Cp": 560.0,
+    "sigma_t": 1400.0,
+    "sigma_f": 1400.0,
+    "cost_per_kg": 400.0,
+    "Cm": 400.0,
+    "alpha": 8.0,
+    "tags": [
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade Ti-6Al-4V/SiC Spring Laminate belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 160.0 GPa and density of 3800.0 kg/m\u00b3.",
+    "application": "Advanced grade Ti-6Al-4V/SiC Spring Laminate belonging to the Metal Matrix & Hybrid Composites (MMC/FML) family, offering an elastic modulus of 160.0 GPa and density of 3800.0 kg/m\u00b3.",
+    "material_family": "Metal Matrix & Hybrid Composites (MMC/FML)"
+  },
+  {
+    "name": "Titanium/CFRP Hybrid Spring",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 140.0,
+    "E2": 80.0,
+    "G12": 35.0,
+    "nu12": 0.3,
+    "rho": 3200.0,
+    "kappa": 6.0,
+    "Cp": 600.0,
+    "sigma_t": 1300.0,
+    "sigma_f": 1300.0,
+    "cost_per_kg": 350.0,
+    "Cm": 350.0,
+    "alpha": 6.0,
+    "tags": [
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade Titanium/CFRP Hybrid Spring belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 140.0 GPa and density of 3200.0 kg/m\u00b3.",
+    "application": "Advanced grade Titanium/CFRP Hybrid Spring belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 140.0 GPa and density of 3200.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Kevlar 49/Epoxy Spring Grade",
+    "family": "Aramid & Synthetic Polymers",
+    "E1": 76.0,
+    "E2": 5.5,
+    "G12": 2.1,
+    "nu12": 0.34,
+    "rho": 1380.0,
+    "kappa": 0.25,
+    "Cp": 1100.0,
+    "sigma_t": 1400.0,
+    "sigma_f": 1400.0,
+    "cost_per_kg": 35.0,
+    "Cm": 35.0,
+    "alpha": 0.04,
+    "tags": [
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade Kevlar 49/Epoxy Spring Grade belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 76.0 GPa and density of 1380.0 kg/m\u00b3.",
+    "application": "Advanced grade Kevlar 49/Epoxy Spring Grade belonging to the Aramid & Synthetic Polymers family, offering an elastic modulus of 76.0 GPa and density of 1380.0 kg/m\u00b3.",
+    "material_family": "Aramid & Synthetic Polymers"
+  },
+  {
+    "name": "CFRP/Rubber Hybrid Leaf Spring",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 60.0,
+    "E2": 8.0,
+    "G12": 3.0,
+    "nu12": 0.3,
+    "rho": 1400.0,
+    "kappa": 0.4,
+    "Cp": 950.0,
+    "sigma_t": 900.0,
+    "sigma_f": 900.0,
+    "cost_per_kg": 45.0,
+    "Cm": 45.0,
+    "alpha": 0.5,
+    "tags": [
+      "spring_min_weight_energy"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy"
+    ],
+    "description": "Advanced grade CFRP/Rubber Hybrid Leaf Spring belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 60.0 GPa and density of 1400.0 kg/m\u00b3.",
+    "application": "Advanced grade CFRP/Rubber Hybrid Leaf Spring belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 60.0 GPa and density of 1400.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Glass/Carbon Interply Hybrid",
+    "family": "Glass Fiber Reinforced Polymers (GFRP)",
+    "E1": 70.0,
+    "E2": 12.0,
+    "G12": 4.5,
+    "nu12": 0.29,
+    "rho": 1650.0,
+    "kappa": 0.45,
+    "Cp": 895.0,
+    "sigma_t": 1050.0,
+    "sigma_f": 1050.0,
+    "cost_per_kg": 28.0,
+    "Cm": 28.0,
+    "alpha": 0.5,
+    "tags": [
+      "spring_min_weight_energy",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "spring_min_weight_energy",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Glass/Carbon Interply Hybrid belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 70.0 GPa and density of 1650.0 kg/m\u00b3.",
+    "application": "Advanced grade Glass/Carbon Interply Hybrid belonging to the Glass Fiber Reinforced Polymers (GFRP) family, offering an elastic modulus of 70.0 GPa and density of 1650.0 kg/m\u00b3.",
+    "material_family": "Glass Fiber Reinforced Polymers (GFRP)"
+  },
+  {
+    "name": "T300/Epoxy Vf=55%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 135.0,
+    "E2": 9.0,
+    "G12": 5.0,
+    "nu12": 0.3,
+    "rho": 1570.0,
+    "kappa": 0.7,
+    "Cp": 900.0,
+    "sigma_t": 1500.0,
+    "sigma_f": 1500.0,
+    "cost_per_kg": 25.0,
+    "Cm": 25.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade T300/Epoxy Vf=55% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 135.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "application": "Advanced grade T300/Epoxy Vf=55% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 135.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "T300/Epoxy Vf=65%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 160.0,
+    "E2": 10.0,
+    "G12": 5.5,
+    "nu12": 0.29,
+    "rho": 1600.0,
+    "kappa": 0.75,
+    "Cp": 890.0,
+    "sigma_t": 1700.0,
+    "sigma_f": 1700.0,
+    "cost_per_kg": 28.0,
+    "Cm": 28.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade T300/Epoxy Vf=65% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 160.0 GPa and density of 1600.0 kg/m\u00b3.",
+    "application": "Advanced grade T300/Epoxy Vf=65% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 160.0 GPa and density of 1600.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "T700S/Epoxy Vf=55%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 135.0,
+    "E2": 9.0,
+    "G12": 5.0,
+    "nu12": 0.3,
+    "rho": 1570.0,
+    "kappa": 0.72,
+    "Cp": 895.0,
+    "sigma_t": 2100.0,
+    "sigma_f": 2100.0,
+    "cost_per_kg": 22.0,
+    "Cm": 22.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade T700S/Epoxy Vf=55% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 135.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "application": "Advanced grade T700S/Epoxy Vf=55% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 135.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "T700S/Epoxy Vf=65%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 160.0,
+    "E2": 10.0,
+    "G12": 5.5,
+    "nu12": 0.29,
+    "rho": 1600.0,
+    "kappa": 0.76,
+    "Cp": 885.0,
+    "sigma_t": 2400.0,
+    "sigma_f": 2400.0,
+    "cost_per_kg": 25.0,
+    "Cm": 25.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade T700S/Epoxy Vf=65% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 160.0 GPa and density of 1600.0 kg/m\u00b3.",
+    "application": "Advanced grade T700S/Epoxy Vf=65% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 160.0 GPa and density of 1600.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "T800H/Epoxy Vf=60%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 160.0,
+    "E2": 9.0,
+    "G12": 5.2,
+    "nu12": 0.3,
+    "rho": 1580.0,
+    "kappa": 0.74,
+    "Cp": 892.0,
+    "sigma_t": 2600.0,
+    "sigma_f": 2600.0,
+    "cost_per_kg": 35.0,
+    "Cm": 35.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade T800H/Epoxy Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 160.0 GPa and density of 1580.0 kg/m\u00b3.",
+    "application": "Advanced grade T800H/Epoxy Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 160.0 GPa and density of 1580.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "IM7/PEEK Vf=60%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 164.0,
+    "E2": 9.0,
+    "G12": 5.0,
+    "nu12": 0.3,
+    "rho": 1570.0,
+    "kappa": 0.72,
+    "Cp": 890.0,
+    "sigma_t": 2400.0,
+    "sigma_f": 2400.0,
+    "cost_per_kg": 120.0,
+    "Cm": 120.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade IM7/PEEK Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 164.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "application": "Advanced grade IM7/PEEK Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 164.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "AS4/PEEK Vf=60%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 135.0,
+    "E2": 9.0,
+    "G12": 5.0,
+    "nu12": 0.3,
+    "rho": 1570.0,
+    "kappa": 0.7,
+    "Cp": 895.0,
+    "sigma_t": 2000.0,
+    "sigma_f": 2000.0,
+    "cost_per_kg": 100.0,
+    "Cm": 100.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade AS4/PEEK Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 135.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "application": "Advanced grade AS4/PEEK Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 135.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "CFRP/PEKK Vf=60%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 140.0,
+    "E2": 9.0,
+    "G12": 5.1,
+    "nu12": 0.3,
+    "rho": 1570.0,
+    "kappa": 0.71,
+    "Cp": 893.0,
+    "sigma_t": 2100.0,
+    "sigma_f": 2100.0,
+    "cost_per_kg": 110.0,
+    "Cm": 110.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade CFRP/PEKK Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 140.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "application": "Advanced grade CFRP/PEKK Vf=60% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 140.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Woven CFRP/Epoxy 5HS Vf=50%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 55.0,
+    "E2": 55.0,
+    "G12": 4.5,
+    "nu12": 0.05,
+    "rho": 1560.0,
+    "kappa": 0.68,
+    "Cp": 900.0,
+    "sigma_t": 700.0,
+    "sigma_f": 700.0,
+    "cost_per_kg": 50.0,
+    "Cm": 50.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Woven CFRP/Epoxy 5HS Vf=50% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 55.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven CFRP/Epoxy 5HS Vf=50% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 55.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Woven CFRP/Epoxy 8HS Vf=50%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 58.0,
+    "E2": 58.0,
+    "G12": 5.0,
+    "nu12": 0.05,
+    "rho": 1560.0,
+    "kappa": 0.69,
+    "Cp": 898.0,
+    "sigma_t": 750.0,
+    "sigma_f": 750.0,
+    "cost_per_kg": 55.0,
+    "Cm": 55.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Woven CFRP/Epoxy 8HS Vf=50% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 58.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "application": "Advanced grade Woven CFRP/Epoxy 8HS Vf=50% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 58.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "3D Woven CFRP/Epoxy",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 45.0,
+    "E2": 45.0,
+    "G12": 8.0,
+    "nu12": 0.1,
+    "rho": 1550.0,
+    "kappa": 0.65,
+    "Cp": 905.0,
+    "sigma_t": 550.0,
+    "sigma_f": 550.0,
+    "cost_per_kg": 80.0,
+    "Cm": 80.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade 3D Woven CFRP/Epoxy belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 45.0 GPa and density of 1550.0 kg/m\u00b3.",
+    "application": "Advanced grade 3D Woven CFRP/Epoxy belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 45.0 GPa and density of 1550.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "NCF CFRP/Epoxy Biaxial",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 50.0,
+    "E2": 50.0,
+    "G12": 9.0,
+    "nu12": 0.05,
+    "rho": 1550.0,
+    "kappa": 0.66,
+    "Cp": 902.0,
+    "sigma_t": 600.0,
+    "sigma_f": 600.0,
+    "cost_per_kg": 60.0,
+    "Cm": 60.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade NCF CFRP/Epoxy Biaxial belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 50.0 GPa and density of 1550.0 kg/m\u00b3.",
+    "application": "Advanced grade NCF CFRP/Epoxy Biaxial belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 50.0 GPa and density of 1550.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "CFRP/Epoxy \u00b145 Laminate",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 15.0,
+    "E2": 15.0,
+    "G12": 40.0,
+    "nu12": 0.8,
+    "rho": 1570.0,
+    "kappa": 0.68,
+    "Cp": 900.0,
+    "sigma_t": 300.0,
+    "sigma_f": 300.0,
+    "cost_per_kg": 40.0,
+    "Cm": 40.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness"
+    ],
+    "description": "Advanced grade CFRP/Epoxy \u00b145 Laminate belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 15.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "application": "Advanced grade CFRP/Epoxy \u00b145 Laminate belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 15.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Thin Ply CFRP/Epoxy UD",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 170.0,
+    "E2": 9.0,
+    "G12": 5.3,
+    "nu12": 0.3,
+    "rho": 1560.0,
+    "kappa": 0.73,
+    "Cp": 892.0,
+    "sigma_t": 3000.0,
+    "sigma_f": 3000.0,
+    "cost_per_kg": 90.0,
+    "Cm": 90.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade Thin Ply CFRP/Epoxy UD belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 170.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "application": "Advanced grade Thin Ply CFRP/Epoxy UD belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 170.0 GPa and density of 1560.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Spread Tow CFRP/Epoxy",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 60.0,
+    "E2": 60.0,
+    "G12": 5.0,
+    "nu12": 0.05,
+    "rho": 1540.0,
+    "kappa": 0.69,
+    "Cp": 900.0,
+    "sigma_t": 800.0,
+    "sigma_f": 800.0,
+    "cost_per_kg": 70.0,
+    "Cm": 70.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade Spread Tow CFRP/Epoxy belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 60.0 GPa and density of 1540.0 kg/m\u00b3.",
+    "application": "Advanced grade Spread Tow CFRP/Epoxy belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 60.0 GPa and density of 1540.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "CFRP/Epoxy Quasi-Isotropic",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 52.0,
+    "E2": 52.0,
+    "G12": 20.0,
+    "nu12": 0.3,
+    "rho": 1570.0,
+    "kappa": 0.68,
+    "Cp": 900.0,
+    "sigma_t": 500.0,
+    "sigma_f": 500.0,
+    "cost_per_kg": 45.0,
+    "Cm": 45.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "column_min_cost_buckling"
+    ],
+    "description": "Advanced grade CFRP/Epoxy Quasi-Isotropic belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 52.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "application": "Advanced grade CFRP/Epoxy Quasi-Isotropic belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 52.0 GPa and density of 1570.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Markforged Continuous CF/Epoxy",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 60.0,
+    "E2": 6.0,
+    "G12": 3.0,
+    "nu12": 0.3,
+    "rho": 1400.0,
+    "kappa": 0.6,
+    "Cp": 920.0,
+    "sigma_t": 700.0,
+    "sigma_f": 700.0,
+    "cost_per_kg": 200.0,
+    "Cm": 200.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength"
+    ],
+    "description": "Advanced grade Markforged Continuous CF/Epoxy belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 60.0 GPa and density of 1400.0 kg/m\u00b3.",
+    "application": "Advanced grade Markforged Continuous CF/Epoxy belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 60.0 GPa and density of 1400.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "Chopped CFRP/Epoxy SMC",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 25.0,
+    "E2": 25.0,
+    "G12": 9.0,
+    "nu12": 0.3,
+    "rho": 1520.0,
+    "kappa": 0.65,
+    "Cp": 905.0,
+    "sigma_t": 280.0,
+    "sigma_f": 280.0,
+    "cost_per_kg": 20.0,
+    "Cm": 20.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_cost_stiffness",
+      "beam_min_cost_strength"
+    ],
+    "scenario_tags": [
+      "beam_min_cost_stiffness",
+      "beam_min_cost_strength"
+    ],
+    "description": "Advanced grade Chopped CFRP/Epoxy SMC belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 25.0 GPa and density of 1520.0 kg/m\u00b3.",
+    "application": "Advanced grade Chopped CFRP/Epoxy SMC belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 25.0 GPa and density of 1520.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
+  },
+  {
+    "name": "CFRP/Epoxy Unidirectional Tape Vf=68%",
+    "family": "Carbon Fiber Reinforced Polymers (CFRP)",
+    "E1": 180.0,
+    "E2": 10.0,
+    "G12": 5.8,
+    "nu12": 0.29,
+    "rho": 1610.0,
+    "kappa": 0.78,
+    "Cp": 885.0,
+    "sigma_t": 2800.0,
+    "sigma_f": 2800.0,
+    "cost_per_kg": 55.0,
+    "Cm": 55.0,
+    "alpha": 0.8,
+    "tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "scenario_tags": [
+      "beam_min_weight_stiffness",
+      "beam_min_weight_strength",
+      "tie_min_weight_stiffness"
+    ],
+    "description": "Advanced grade CFRP/Epoxy Unidirectional Tape Vf=68% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 180.0 GPa and density of 1610.0 kg/m\u00b3.",
+    "application": "Advanced grade CFRP/Epoxy Unidirectional Tape Vf=68% belonging to the Carbon Fiber Reinforced Polymers (CFRP) family, offering an elastic modulus of 180.0 GPa and density of 1610.0 kg/m\u00b3.",
+    "material_family": "Carbon Fiber Reinforced Polymers (CFRP)"
   }
 ]

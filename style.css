@@ -759,8 +759,19 @@ tbody td {
 .mat-prop-label { font-size: 0.57rem; color: var(--text-label); }
 .mat-prop-value { font-family: var(--mono); font-size: 0.76rem; font-weight: 700; color: var(--text); }
 
+.mat-family-badge {
+  font-size: 0.58rem;
+  font-weight: 500;
+  background: var(--teal-light);
+  color: var(--teal);
+  border: 1px solid rgba(92,79,71,0.25);
+  border-radius: var(--r-xs);
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+
 .mat-msi-row {
-  display: flex; align-items: baseline; gap: 6px;
+  display: flex; align-items: center; gap: 6px;
   padding: 5px 12px; background: var(--amber-light);
   border-bottom: 1px solid rgba(180,83,9,0.15);
 }
@@ -768,9 +779,21 @@ tbody td {
 .mat-msi-value { font-family: var(--mono); font-size: 0.86rem; font-weight: 700; color: var(--amber); }
 .mat-msi-units { font-family: var(--mono); font-size: 0.59rem; color: rgba(146,64,14,0.5); font-style: italic; }
 
+.mat-score-badge {
+  font-family: var(--font);
+  font-size: 0.62rem;
+  font-weight: 600;
+  background: var(--green-light);
+  color: var(--green);
+  border: 1px solid rgba(114,56,61,0.25);
+  border-radius: var(--r-xs);
+  padding: 2px 6px;
+  margin-left: auto;
+}
+
 .mat-application {
   display: flex; align-items: flex-start; gap: 5px;
-  padding: 6px 12px; font-size: 0.72rem; color: var(--text-mid); line-height: 1.5;
+  padding: 8px 12px; font-size: 0.72rem; color: var(--text-mid); line-height: 1.5;
 }
 
 /* ── FOOTER ─────────────────────────────────────────────────── */

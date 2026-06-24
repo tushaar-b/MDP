@@ -1659,7 +1659,27 @@ function _buildFeatureVector(mat, scenKey, E_eff, rho_lam, D11, D22) {
   ];
 }
 
-window.CLT.fetchMaterialMatch = async function (dVals, indicesM123, msiCtx, count = 5) {
+window.CLT.fetchMaterialMatch = async function (dVals, indicesM123, msiCtx, theta = 0.0, count = 5) {
+  // --- FastAPI Backend Fetch with Fallback ---
+  try {
+    const backendResponse = await fetch('http://localhost:9000/api/recommend-materials', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ dVals, indicesM123, msiCtx, count, theta })
+    });
+    if (backendResponse.ok) {
+      const data = await backendResponse.json();
+      if (data && data.html) {
+        console.debug("[CLT] Recommendations loaded from FastAPI backend.");
+        return data.html;
+      }
+    }
+  } catch (err) {
+    console.warn("FastAPI backend matching failed, falling back to local JS matching:", err.message);
+  }
+
   const E_eff = indicesM123.E_eff || 50;
   const rho_lam = msiCtx?.rho_eff != null ? msiCtx.rho_eff * 1000 : 1600;
   const scenKey = msiCtx ? _guessScenarioKey(msiCtx.label) : '';

@@ -220,6 +220,7 @@ window.runAnalysis = function () {
   const layerData = Array.from(rows).map(row => ({
     t:         parseFloat(row.querySelector('.inp-t').value),
     theta_rad: parseFloat(row.querySelector('.inp-theta').value) * (Math.PI / 180),
+    theta:     parseFloat(row.querySelector('.inp-theta').value),
     E1:        parseFloat(row.querySelector('.inp-e1').value),
     E2:        parseFloat(row.querySelector('.inp-e2').value),
     G12:       parseFloat(row.querySelector('.inp-g12').value),
@@ -284,10 +285,12 @@ window.runAnalysis = function () {
     Dx:   D11,
     h:    totalT,
   });
+  const theta = Math.abs(layerData[0].theta);
   _aiContext = {
     dMatrix:  { dx: _sci(D11), dy: _sci(D22), dxy: _sci(D66) },
     indicesM123,
     msiCtx: msiResult ? { ...msiResult, E_eff, rho_eff: rho_kg / 1000 } : null,
+    theta: theta,
   };
   _aiFetched = false;
   // Reset AI output panel for the next fetch
@@ -460,7 +463,8 @@ window.getAISuggestions = function () {
   window.CLT.fetchMaterialMatch(
     _aiContext.dMatrix,
     _aiContext.indicesM123,
-    _aiContext.msiCtx
+    _aiContext.msiCtx,
+    _aiContext.theta
   )
     .then(html => { aiOut.innerHTML = html || '<em>No response from AI.</em>'; })
     .catch(err  => { aiOut.innerHTML = `<span class="ai-error">⚠ ${err.message}</span>`;

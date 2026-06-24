@@ -24,17 +24,30 @@ The CLT Solver is an advanced web application designed for analyzing composite l
 
 ## Local Development
 
-To run the project locally, simply serve the directory using any static web server. For example:
+To run the project locally with complete backend separation:
 
+### 1. Run the Backend Service (FastAPI)
+The backend runs the native XGBoost Ranker model:
 ```bash
-# Using Python 3
-python3 -m http.server 8000
+# Install dependencies if needed
+pip install fastapi uvicorn xgboost pandas numpy
 
-# Using Node.js
-npx serve .
+# Start the backend server on port 9000
+python3 app_backend.py
 ```
 
-Then, open your browser and navigate to the provided local URL (e.g., `http://localhost:8000`).
+### 2. Serve the Frontend Web Application
+Serve the root directory using any static web server (e.g. on port 8080):
+```bash
+# Using Node.js http-server
+npx http-server . -p 8080
+
+# Or using Python 3
+python3 -m http.server 8080
+```
+
+Then, open your browser and navigate to `http://localhost:8080`.
+The frontend will automatically communicate with the FastAPI backend at `http://localhost:9000/api/recommend-materials`, falling back to local client-side matching if the backend is not running.
 
 ## Material Intelligence Engine
 
